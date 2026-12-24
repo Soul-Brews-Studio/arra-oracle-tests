@@ -7,7 +7,7 @@ never a server that already runs. Needs bun 1.4 or later.
 ## From the code repo: did my change break anything?
 
 ```bash
-bun add -d github:Soul-Brews-Studio/arra-oracle-tests   # once
+bun add -d github:Soul-Brews-Studio/arra-oracle-tests#v0.1.0   # once
 bunx arra-test                   # the modules that are on
 bunx arra-test search notes      # only these
 ```
