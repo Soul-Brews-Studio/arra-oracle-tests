@@ -1,0 +1,12 @@
+{
+  "name": "arra-oracle-tests",
+  "version": "0.1.0",
+  "description": "Black-box tests for arra-oracle-v3: they start a server of any version and ask it over HTTP.",
+  "type": "module",
+  "license": "MIT",
+  "repository": "github:Soul-Brews-Studio/arra-oracle-tests",
+  "bin": { "arra-test": "bin/arra-test.ts" },
+  "files": ["bin", "lib", "modules", "modules.json"],
+  "engines": { "bun": ">=1.4.0" },
+  "scripts": { "test": "bun bin/arra-test.ts" }
+}
